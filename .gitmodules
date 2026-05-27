@@ -1,0 +1,9 @@
+[submodule "Sorting-Algorithms-Visualizer"]
+	path = Sorting-Algorithms-Visualizer
+	url = https://github.com/Eydo99/Sorting-Algorithms.git
+[submodule "RB-trees-and-BSTs-becnhmarking"]
+	path = RB-trees-and-BSTs-becnhmarking
+	url = https://github.com/Eydo99/RB-trees-and-BSTs-becnhmarking.git
+[submodule "Graphs_Algorithms_Benchmarking"]
+	path = Graphs_Algorithms_Benchmarking
+	url = https://github.com/Eydo99/Graphs_Algorithms_Benchmarking.git
